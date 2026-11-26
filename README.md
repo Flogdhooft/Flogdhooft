@@ -21,7 +21,7 @@ La rigueur technique, la méthodologie et l'autonomie acquises dans l'audio stru
 
 ## `Florian@Goudenhooft:~$ ls projects/`
 
-* **[Metronome](https://github.com/Flogdhooft/Metronome) (JavaScript / Web Audio API) :** Métronome web interactif avec gestion précise du tempo (30 à 300 BPM).
+* **[Metronome](https://github.com/Flogdhooft/Metronome) (JavaScript / Web Audio API) :** Métronome web interactif avec gestion du tempo (30 à 300 BPM).
 * **[ClimbingLogbook](https://github.com/Flogdhooft/ClimbingLogbook) (Python) :** Outil de commande (CLI) pour analyser des cotations lors de séances d'escalade.
 * **Plateformes & Labs :** ![freeCodeCamp](https://img.shields.io/badge/freeCodeCamp-0A0A23?style=flat&logo=freecodecamp&logoColor=white) ![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=flat&logo=tryhackme&logoColor=white) ![LabEx](https://img.shields.io/badge/LabEx-2E7D32?style=flat&logo=linux&logoColor=white)
 
