@@ -29,5 +29,6 @@ La rigueur technique, la méthodologie et l'autonomie acquises dans l'audio stru
 
 ## `Florian@Goudenhooft:~$ cat contact.txt`
 
+* ![freeCodeCamp](https://img.shields.io/badge/freeCodeCamp-0A0A23?style=flat&logo=freecodecamp&logoColor=white) : [Flogdhooft](https://www.freecodecamp.org/flogdhooft)
 * ![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white) : [Florian Goudenhooft](https://www.linkedin.com/in/ableton/)
 * ![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=flat&logo=gmail&logoColor=white) : [flogoudenhooft@gmail.com](mailto:flogoudenhooft@gmail.com)
